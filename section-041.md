@@ -1,0 +1,3 @@
+## 41. · Right of electors of States.
+
+No adult person who has or acquires a right to vote at elections for the more numerous House of the Parliament of a State shall, while the right continues, be prevented by any law of the Commonwealth from voting at elections for either House of the Parliament of the Commonwealth.
