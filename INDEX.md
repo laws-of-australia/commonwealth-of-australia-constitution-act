@@ -91,7 +91,7 @@
 - [70. · Certain powers of Governors to vest in Governor-General.](section-070.md)
 - [Chapter III.— · The Judicature.](other/Chapter-III.md)
 - [71. · Judicial power and Courts.](section-071.md)
-- [72. · Judges’ appointment, tenure, and remuneration.](section-072.md)
+- [72. · Judges’ appointment, tenure and remuneration.](section-072.md)
 - [73. · Appellate jurisdiction of High Court.](section-073.md)
 - [74. · Appeal to Queen in Council.](section-074.md)
 - [75. · Original jurisdiction of High Court.](section-075.md)
