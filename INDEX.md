@@ -151,7 +151,6 @@
 - [Chapter VII.— · Miscellaneous.](other/Chapter-VII.md)
 - [125. · Seat of Government.](section-125.md)
 - [126. · Power to Her Majesty to authorise Governor-General to appoint deputies.](section-126.md)
-- [127. · Aborigines not to be counted in reckoning population.](section-127.md)
 - [Chapter VIII.— · Alteration of the Constitution.](other/Chapter-VIII.md)
 - [128. · Mode of altering the Constitution.](section-128.md)
 - [SCHEDULE.](other/schedule.md)
